@@ -4,6 +4,6 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/password-generator/',
+  // I have removed the 'base' property here
   plugins: [react(), tailwindcss()],
 })
